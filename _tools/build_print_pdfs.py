@@ -19,8 +19,8 @@ from pypdf import PdfReader, PdfWriter
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 BRIEFS = {
-    "smart-on-crime-washington": "Smart on Crime, Smart on the Budget: Washington (BarNone Research Brief No. 4)",
-    "smart-on-crime-washington-summary": "Smart on Crime, Smart on the Budget: Washington, summary (BarNone Research Brief No. 4)",
+    "smart-on-crime-washington": "Smart on Crime, Smart on the Budget: Washington (BarNone Research Report No. 4)",
+    "smart-on-crime-washington-summary": "Smart on Crime, Smart on the Budget: Washington, summary (BarNone Research Report No. 4)",
     "smart-on-crime-idaho": "Smart on Crime, Smart on the Budget: Idaho (BarNone Research Brief No. 5)",
 }
 
