@@ -24,6 +24,12 @@ BRIEFS = {
 }
 
 
+# PDF "Subject" line; briefs not listed here are still discussion drafts.
+SUBJECTS = {
+    "smart-on-crime-washington": "Final report, December 2026",
+}
+
+
 def serve():
     handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(ROOT))
     handler.log_message = lambda *a, **k: None
@@ -58,7 +64,8 @@ async def build(browser, base, slug, title):
     writer = PdfWriter()
     for p in reader.pages:
         writer.add_page(p)
-    writer.add_metadata({"/Title": title, "/Author": "BarNone", "/Subject": "Discussion draft, November 2026"})
+    subject = SUBJECTS.get(slug, "Discussion draft, November 2026")
+    writer.add_metadata({"/Title": title, "/Author": "BarNone", "/Subject": subject})
     with open(ROOT / f"{slug}.pdf", "wb") as fh:
         writer.write(fh)
     n = len(reader.pages)
