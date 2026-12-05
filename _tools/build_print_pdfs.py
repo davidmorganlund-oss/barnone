@@ -20,7 +20,15 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 BRIEFS = {
     "smart-on-crime-washington": "Smart on Crime, Smart on the Budget: Washington (BarNone Research Brief No. 4)",
+    "smart-on-crime-washington-summary": "Smart on Crime, Smart on the Budget: Washington, summary (BarNone Research Brief No. 4)",
     "smart-on-crime-idaho": "Smart on Crime, Smart on the Budget: Idaho (BarNone Research Brief No. 5)",
+}
+
+
+# PDF "Subject" line; briefs not listed here are still discussion drafts.
+SUBJECTS = {
+    "smart-on-crime-washington": "Final report, December 2026",
+    "smart-on-crime-washington-summary": "Summary of the final report, December 2026",
 }
 
 
@@ -58,7 +66,8 @@ async def build(browser, base, slug, title):
     writer = PdfWriter()
     for p in reader.pages:
         writer.add_page(p)
-    writer.add_metadata({"/Title": title, "/Author": "BarNone", "/Subject": "Discussion draft, November 2026"})
+    subject = SUBJECTS.get(slug, "Discussion draft, November 2026")
+    writer.add_metadata({"/Title": title, "/Author": "BarNone", "/Subject": subject})
     with open(ROOT / f"{slug}.pdf", "wb") as fh:
         writer.write(fh)
     n = len(reader.pages)

@@ -47,6 +47,7 @@ jobs:
           if-no-files-found: ignore
           path: |
             smart-on-crime-washington.pdf
+            smart-on-crime-washington-summary.pdf
             smart-on-crime-idaho.pdf
             smart-on-crime-washington-cover.png
             smart-on-crime-idaho-cover.png
@@ -55,7 +56,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add smart-on-crime-washington.pdf smart-on-crime-idaho.pdf smart-on-crime-washington-cover.png smart-on-crime-idaho-cover.png
+          git add smart-on-crime-washington.pdf smart-on-crime-washington-summary.pdf smart-on-crime-idaho.pdf smart-on-crime-washington-cover.png smart-on-crime-idaho-cover.png
           if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
           git commit -m "Rebuild the Washington and Idaho brief PDFs from _tools/print"
           git push
