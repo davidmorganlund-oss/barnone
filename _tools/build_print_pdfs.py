@@ -20,6 +20,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 BRIEFS = {
     "smart-on-crime-washington": "Smart on Crime, Smart on the Budget: Washington (BarNone Research Brief No. 4)",
+    "smart-on-crime-washington-summary": "Smart on Crime, Smart on the Budget: Washington, summary (BarNone Research Brief No. 4)",
     "smart-on-crime-idaho": "Smart on Crime, Smart on the Budget: Idaho (BarNone Research Brief No. 5)",
 }
 
@@ -27,6 +28,7 @@ BRIEFS = {
 # PDF "Subject" line; briefs not listed here are still discussion drafts.
 SUBJECTS = {
     "smart-on-crime-washington": "Final report, December 2026",
+    "smart-on-crime-washington-summary": "Summary of the final report, December 2026",
 }
 
 
