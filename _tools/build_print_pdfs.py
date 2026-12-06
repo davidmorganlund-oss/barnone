@@ -1,4 +1,4 @@
-"""Build the designed print PDFs (Briefs 4 and 5) from their HTML sources in _tools/print/.
+"""Build the designed print PDFs (Reports 4, 5 and 6) from their HTML sources in _tools/print/.
 
 Usage (from the repository root):
     python3 _tools/build_print_pdfs.py                 # both briefs
@@ -23,6 +23,8 @@ BRIEFS = {
     "smart-on-crime-washington-summary": "Smart on Crime, Smart on the Budget: Washington, summary (BarNone Research Report No. 4)",
     "smart-on-crime-idaho": "Smart on Crime, Smart on the Budget: Idaho (BarNone Research Report No. 5)",
     "smart-on-crime-idaho-summary": "Smart on Crime, Smart on the Budget: Idaho, summary (BarNone Research Report No. 5)",
+    "smart-on-crime-oregon": "Smart on Crime, Smart on the Budget: Oregon (BarNone Research Report No. 6)",
+    "smart-on-crime-oregon-summary": "Smart on Crime, Smart on the Budget: Oregon, summary (BarNone Research Report No. 6)",
 }
 
 
@@ -32,6 +34,8 @@ SUBJECTS = {
     "smart-on-crime-washington-summary": "Summary of the final report, December 2026",
     "smart-on-crime-idaho": "Final report, December 2026",
     "smart-on-crime-idaho-summary": "Summary of the final report, December 2026",
+    "smart-on-crime-oregon": "Final report, December 2026",
+    "smart-on-crime-oregon-summary": "Summary of the final report, December 2026",
 }
 
 

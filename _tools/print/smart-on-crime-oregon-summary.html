@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Smart on Crime, Smart on the Budget: Oregon (summary of BarNone Research Report No. 6)</title>
+<link rel="stylesheet" href="print.css">
+<style>
+/* summary pieces (shared with the Washington summary) */
+h3{font-size:12.8pt;line-height:16pt}
+.wm{font-family:Michroma,sans-serif;font-size:15pt;letter-spacing:.04em;border-bottom:1.5pt solid var(--ink);display:inline-block;padding-bottom:1pt}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);border:.75pt solid var(--line);border-radius:7pt;background:var(--tint);margin:12pt 0}
+.strip>div{padding:10pt 10pt 9pt;border-left:.75pt solid var(--line)}
+.strip>div:first-child{border-left:0}
+.strip .stat{font-size:19.5pt;line-height:24pt;margin-bottom:3pt}
+.strip p{font-family:"Nunito Sans",sans-serif;font-size:9.8pt;line-height:13pt;color:var(--muted);margin:0}
+.lb{background:var(--tint);border-left:3pt solid var(--orange);border-radius:0 7pt 7pt 0;padding:10pt 14pt}
+.lb.r{border-left-color:var(--red)}
+.lb h4{font-size:10.5pt;font-weight:600}
+.lb p{margin:0}
+.five{display:grid;grid-template-columns:24pt 1fr;row-gap:9pt;margin-top:6pt}
+.five .n{font-family:"Nunito Sans",sans-serif;font-weight:800;color:var(--red);font-size:18pt;line-height:20pt}
+.five h4{font-size:12pt;font-weight:600;margin:2pt 0 2pt}
+.five p{color:var(--muted);margin:0}
+.wf{display:grid;grid-template-columns:22pt 168pt 1fr;align-items:center;border-bottom:.75pt solid var(--line);padding:6pt 0}
+.wf .n{font-family:"Nunito Sans",sans-serif;font-weight:800;color:var(--red);font-size:16.5pt}
+.wf h4{font-size:11.2pt;font-weight:600;margin:0 0 1pt;line-height:14pt}
+.wf p{font-size:9.4pt;line-height:12.5pt;color:var(--muted);margin:0}
+.wf .bar{display:flex;align-items:center;font-family:"Nunito Sans",sans-serif;font-weight:700;font-size:11.2pt}
+.wf .bar i{display:block;height:18pt;background:var(--red);border-radius:2pt;margin-right:6pt}
+.say{background:var(--ink);border-radius:7pt;padding:12pt 16pt;margin:12pt 0;color:#fff}
+.say .k{font-family:"Nunito Sans",sans-serif;font-weight:700;font-size:9pt;letter-spacing:.32em;color:#f1e3d8;margin-bottom:7pt}
+.say p{margin:0 0 5pt;font-size:10.5pt;line-height:15.5pt}
+.say p:last-child{margin:0}
+.fac{display:grid;grid-template-columns:150pt 1fr;align-items:center;row-gap:12pt;position:relative;margin-top:10pt}
+.fac span{font-family:"Nunito Sans",sans-serif;font-size:9.8pt}
+.fac .b{display:flex;align-items:center;font-family:"Nunito Sans",sans-serif;font-size:9.8pt}
+.fac .b i{display:block;height:15pt;margin-right:5pt}
+.leg i{display:inline-block;width:8pt;height:8pt;margin:0 4pt -1pt 0}
+.wtable th{font-size:8.2pt;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+.wtable tr:nth-child(odd):not(:first-child) td{background:var(--tint)}
+.wtable td.l{font-family:"Nunito Sans",sans-serif;font-weight:700;font-size:10pt;line-height:13.5pt}
+.top{border-top:4pt solid var(--red);border-radius:6pt}
+.top.o{border-top-color:var(--orange)}
+.top ul{margin:4pt 0 0;padding-left:14pt}
+.top li{font-size:9.8pt;line-height:13.5pt;margin-bottom:4pt}
+.person{background:var(--ink);border-radius:7pt;padding:10pt 12pt;color:#fff}
+.person h4{font-size:16.5pt;line-height:20pt;color:#f1e3d8;margin-bottom:3pt}
+.person p{font-size:9.8pt;line-height:13.5pt;margin:0}
+.track{border:.75pt solid var(--line);border-radius:7pt;overflow:hidden;margin:0 0 9pt}
+.track .hd{background:var(--ink);color:#fff;display:flex;align-items:center;padding:7pt 12pt;font-family:"Nunito Sans",sans-serif}
+.track .hd .L{font-size:15pt;font-weight:800;margin-right:9pt}
+.track .hd .t{font-size:11.2pt;font-weight:700}
+.track .hd .g{margin-left:auto;font-size:9pt;color:#f1e3d8}
+.track ul{margin:0;padding:7pt 14pt 6pt 28pt}
+.track li{font-size:9.8pt;line-height:13.5pt;margin-bottom:4pt}
+.sb{font-family:"Bitter",serif;font-weight:700}
+.ntab td{text-align:right}
+.ntab td:first-child{text-align:left}
+.ntab th{text-align:right}
+.ntab th:first-child{text-align:left}
+.ntab tr.net td{background:var(--ink) !important;color:#fff;font-family:"Nunito Sans",sans-serif;font-weight:700}
+.ntab tr.net td.big{font-size:12pt}
+.clem .nums{display:grid;grid-template-columns:repeat(4,1fr);margin-top:2pt}
+.clem .nums div{font-family:"Nunito Sans",sans-serif;color:#f1e3d8;font-size:9.4pt;line-height:12.5pt}
+.clem .nums b{display:block;font-size:27pt;line-height:32pt;color:#fff;font-weight:800}
+.clem .gb{display:grid;grid-template-columns:86pt 1fr 40pt;align-items:center;margin-top:8pt;font-family:"Nunito Sans",sans-serif;font-size:9.8pt;color:#f1e3d8}
+.clem .gb .tr{height:12pt;background:#3a3a40;border-radius:2pt}
+.clem .gb .tr i{display:block;height:12pt;border-radius:2pt}
+.clem .gb b{text-align:right;color:#fff;font-size:12pt}
+.wi{border:.75pt solid var(--line);border-left:3pt solid var(--red);border-radius:0 7pt 7pt 0;padding:9pt 14pt 8pt;margin:0 0 9pt}
+.wi h4{font-size:12pt;line-height:15pt;margin-bottom:4pt}
+.wi p{font-size:9.8pt;line-height:14.5pt;margin:0 0 3pt}
+.wi p:last-child{margin:0}
+.wi .k{font-family:"Nunito Sans",sans-serif;font-weight:700;color:var(--red)}
+.wi .k2{font-family:"Nunito Sans",sans-serif;font-weight:700;color:var(--dred)}
+.hc .b i{height:11pt}
+.srclist{border-top:0;margin-top:4pt}
+.srclist>div{display:grid;grid-template-columns:22pt 1fr;border-bottom:.75pt solid var(--line);padding:3pt 0 2.5pt}
+.srclist .n{font-family:"Nunito Sans",sans-serif;font-weight:700;color:var(--red);font-size:9.4pt;line-height:12.5pt}
+.srclist p{font-size:8.6pt;line-height:11.3pt;margin:0}
+.srclist .u{font-family:"Nunito Sans",sans-serif;font-size:8.2pt;line-height:10.5pt;color:var(--foot);margin-top:0}
+.kicker{display:flex;justify-content:space-between;align-items:baseline}
+.kicker .step{color:var(--foot);letter-spacing:.2em;font-weight:700}
+.qa{border-bottom:.75pt solid var(--line);padding:6pt 0 6pt}
+.qa h4{font-size:11pt;line-height:14pt;margin:0 0 2pt}
+.qa p{font-size:9.6pt;line-height:13.4pt;margin:0;color:var(--muted)}
+.mast{display:flex;align-items:center;justify-content:space-between;margin-bottom:6pt}
+.timeline{display:grid;grid-template-columns:repeat(5,1fr);gap:4pt;margin:6pt 0}
+.timeline div{background:var(--tint);border-radius:5pt;padding:6pt 7pt;font-family:"Nunito Sans",sans-serif;font-size:8.6pt;line-height:11pt}
+.timeline div b{display:block;color:var(--red);font-size:9.4pt}
+.timeline div.hl{background:var(--ink);color:#fff}
+.timeline div.hl b{color:var(--peach)}
+.tight td{padding:3.5pt 6pt 3pt;font-size:9pt;line-height:12pt}
+.tight th{padding:4.5pt 6pt 4pt}
+.tag{display:inline-block;font-family:"Nunito Sans",sans-serif;font-size:8.2pt;line-height:10pt;font-weight:800;letter-spacing:.2em;text-transform:uppercase;padding:2pt 7pt;border-radius:3pt;margin-bottom:4pt}
+.tag.f{background:var(--ink);color:#fff}.tag.r{background:var(--red);color:#fff}.tag.a{background:var(--orange);color:#fff}
+</style>
+</head>
+<body data-footer="BarNone · Smart on Crime, Smart on the Budget: Oregon · Summary · December 2026">
+
+<!-- S1 · The ask -->
+<section class="page">
+  <div class="mast">
+    <div><div class="kicker" style="margin:0">BarNone Research Report No. 6 · Summary of the final report</div></div>
+    <img src="barnone-logo-full-color.svg" alt="BarNone" style="width:62pt">
+  </div>
+  <h1 style="font-size:27pt;line-height:30pt">Smart on Crime,<br>Smart on the Budget: Oregon</h1>
+  <div class="rule"><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="sans" style="font-size:15pt;line-height:19pt;font-weight:700;color:var(--red);margin-bottom:8pt">A $1.22 billion prison is not the future.</div>
+  <p>The Oregon State Penitentiary (OSP) is 160 years old, and the Secretary of State's auditors say it will soon be functionally obsolete. The Department of Corrections (DOC) plans to replace it: its 2027&ndash;29 facility plan lists $1.22 billion, about $2.06 billion once 25 years of bond interest are paid. Oregon already holds about one in six fewer people than in 2016, and its Criminal Justice Commission found no additional prison will be needed in the next ten years (a finding about adding prisons; it doesn't settle how to replace OSP). This report shows how Oregon can close OSP with beds it already has.</p>
+  <div class="strip" style="margin:6pt 0">
+    <div><div class="stat">$1.22B</div><p>DOC's plan to replace OSP, 2027&ndash;33 (facility plan, 2026)</p></div>
+    <div><div class="stat">~3,160</div><p>Beds of physical capacity above the April 2026 count; many dark, not staffed</p></div>
+    <div><div class="stat">1,309</div><p>People in prison age 61 and older, May 2026</p></div>
+    <div><div class="stat">$55&ndash;150M</div><p>Debt payments avoided every two years, central $146M: cost avoidance, not cash (BarNone estimate)</p></div>
+  </div>
+  <h3>What the data show</h3>
+  <div class="five" style="row-gap:3pt;grid-template-columns:24pt 1fr 24pt 1fr;column-gap:4pt">
+    <span class="n">1</span><div><h4>Fewer people, more money</h4><p>Population down 17.6% since 2016; $218.36 a day per prison bed vs. $15.09 for supervision.</p></div>
+    <span class="n">2</span><div><h4>The beds exist; staff are the limit</h4><p>15,310 beds of physical capacity, 14,174 budgeted, 12,150 people (audit, 2026).</p></div>
+    <span class="n">3</span><div><h4>DOC's own plan may move everyone out</h4><p>If it rebuilds on site, DOC's own timeline relocates OSP's population for about five years.</p></div>
+    <span class="n">4</span><div><h4>Risk falls with age; release is rare</h4><p>12 of 166 early medical release applicants were granted from 2013 to 2021; 11 died waiting.</p></div>
+  </div>
+  <div class="lb r" style="margin-top:10pt"><h4>What we recommend</h4><p class="sm">1. Don't fund the $20 million design phase of a full-size replacement; fund a closure and transition plan. 2. Close OSP by June 30, 2033, once readiness conditions are met: staffed receiving beds, a 200 to 250-bed medical and geriatric unit in Salem, and a negotiated workforce transition. 3. Bring the population down on purpose, with working medical and elder release and community supervision funded at its real cost.</p></div>
+</section>
+
+<!-- S2 · Analysis -->
+<section class="page">
+  <div class="kicker">Findings and analysis<span class="step">The beds and the money</span></div>
+  <h1>Oregon has room for everyone<br>who must stay, without OSP</h1>
+  <div class="rule"><i></i><i></i><i></i><i></i><i></i></div>
+  <span class="tag f">DOC's own timeline, if it rebuilds on the current campus</span>
+  <div class="timeline">
+    <div><b>2026&ndash;27</b>Research</div>
+    <div><b>2027&ndash;28</b>Site planning</div>
+    <div class="hl"><b>2029&ndash;30</b>"If necessary, all AICs will be relocated to other facilities."</div>
+    <div><b>2030&ndash;34</b>Construction</div>
+    <div><b>2034&ndash;35</b>"AICs return to completed facility."</div>
+  </div>
+  <p class="sm">If DOC can house OSP's population elsewhere for about five years, Oregon should ask what it would take to do it for good. (DOC's OSP replacement page, July 23, 2026.)</p>
+  <span class="tag a">BarNone analysis of the July 2026 audit and Oct. 2026 forecast</span>
+  <table class="wtable ntab tight">
+    <tr><th style="width:68%">Men's beds outside OSP and Coffee Creek</th><th>Beds</th></tr>
+    <tr><td class="l">Budgeted and staffed (June 2024)</td><td>about 10,250</td></tr>
+    <tr><td class="l">Built but dark: reopened with OSP's staff and budget</td><td>about 1,180</td></tr>
+    <tr><td class="l">New medical and geriatric unit in Salem</td><td>225</td></tr>
+    <tr class="net"><td>Men's beds without OSP</td><td class="big">11,656</td></tr>
+  </table>
+  <p class="sm">With a 5% reserve, that holds about 11,070 men. The October 2026 forecast expects 11,800 by 2036, so Oregon needs about 730 fewer men than forecast, a little below today's 11,200. That is a ten-year statewide total, not a release list.</p>
+  <span class="tag a">BarNone estimates per biennium, nominal dollars, not a fiscal note</span>
+  <table class="wtable ntab tight">
+    <tr><th style="width:46%">Millions per biennium</th><th>Cautious</th><th>Central</th><th>Upper bound</th></tr>
+    <tr><td class="l">Debt payments avoided</td><td>+55</td><td>+146</td><td>+150</td></tr>
+    <tr><td class="l">Supervision funded at its real cost</td><td>&minus;68</td><td>&minus;64</td><td>&minus;60</td></tr>
+    <tr><td class="l">Medical and elder release placements</td><td>&minus;16</td><td>&minus;10</td><td>&minus;4</td></tr>
+    <tr class="net"><td>Net of the plan's own costs</td><td class="big">&minus;29</td><td class="big">+72</td><td class="big">+86</td></tr>
+  </table>
+  <p class="sm">This is cost avoidance, not cash savings: Oregon doesn't spend money it never borrows, so reinvestment must be appropriated (Rec. 8). Cautious: DOC's 2024 $624M estimate, 3.5% bonds. Central: $1.22B plan at 4.5%. The upper bound is unadjusted for inflation or timing. Not scored: one-time transition, moving people, carrying the vacated site, and the medical unit's running costs, partly offset by operating savings we can't price. Even in the cautious case, Oregon avoids a $624 million-plus commitment and decades of staffing 2,250 beds. Bed math holds if the reserve is 3% to 8% and the forecast is within 5% (report page 10).</p>
+</section>
+
+<!-- S3 · Recommendations -->
+<section class="page">
+  <div class="kicker">Recommendations at a glance<span class="step">Who acts</span></div>
+  <h1>What we're asking for,<br>and who can act</h1>
+  <div class="rule"><i></i><i></i><i></i><i></i><i></i></div>
+  <p class="sm">These are BarNone's recommendations. Page numbers point to the full report. Five (1, 2, 6, 9 and 11) need no new policy bill. Full timing is on report page 17.</p>
+  <table class="wtable tight" style="margin-top:4pt">
+    <tr><th style="width:56%">Recommendation</th><th style="width:26%">Who acts</th><th>New law?</th><th>Page</th></tr>
+    <tr><td class="l">1. Count who's inside OSP by age, custody, sentence and medical need, by Dec. 2027</td><td>Budget note</td><td>No</td><td>17</td></tr>
+    <tr><td class="l">2. Decline the $20M design phase; fund a closure plan due Sept. 2028</td><td>Ways and Means</td><td>No</td><td>17</td></tr>
+    <tr><td class="l">3. Close OSP by June 30, 2033, when readiness conditions are met</td><td>Legislature</td><td>For a target</td><td>12</td></tr>
+    <tr><td class="l">4. Build a 200 to 250-bed medical and geriatric unit in Salem</td><td>Capital budget</td><td>No</td><td>12</td></tr>
+    <tr><td class="l">5. Plan and price maximum and behavioral health housing</td><td>DOC, Disability Rights Oregon</td><td>No</td><td>12</td></tr>
+    <tr><td class="l">6. Use the medical release law Oregon has; fund placements</td><td>DOC, Board of Parole</td><td>No</td><td>13</td></tr>
+    <tr><td class="l">7. A clinician-led medical release review with public data</td><td>Legislature</td><td>Yes</td><td>13</td></tr>
+    <tr><td class="l">8. A reinvestment account funded by a fixed appropriation matched to debt not issued, and by cuts that follow closures</td><td>Legislature</td><td>Yes</td><td>14</td></tr>
+    <tr><td class="l">9. Fund community supervision at its real cost</td><td>Ways and Means</td><td>No</td><td>14</td></tr>
+    <tr><td class="l">10. A geriatric second-look hearing, victims heard</td><td>Legislature (two-thirds where Measure 11 applies)</td><td>Yes</td><td>13</td></tr>
+    <tr><td class="l">11. Published clemency criteria for the old and very sick</td><td>Governor</td><td>No</td><td>13</td></tr>
+    <tr><td class="l">12. Bargain the workforce transition, no layoffs as the goal</td><td>DAS, DOC, AFSCME, SEIU 503</td><td>No</td><td>15</td></tr>
+    <tr><td class="l">13. Plan the 200-acre Salem site for housing and jobs</td><td>DAS, City of Salem</td><td>Yes</td><td>16</td></tr>
+  </table>
+  <div class="lb r" style="margin-top:10pt"><h4>Questions to ask DOC now</h4><p class="sm">How many people at OSP need medical or geriatric care, and how many are terminally ill? How many dark beds can be staffed, by custody level and unit? What does OSP cost to operate each year, apart from its staff?</p></div>
+</section>
+
+<!-- S4 · Common questions -->
+<section class="page">
+  <div class="kicker">Common questions<span class="step">Guardrails</span></div>
+  <h1 style="margin-bottom:2pt">Common questions,<br>and how the plan answers them</h1>
+  <div class="rule"><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="qa"><h4>Does this let dangerous people out?</h4><p>Most of the plan moves people; it doesn't release them. Releases go through the Board of Parole or the Governor, case by case, with victims heard. Of people released in late 2022, 13.5% were back in prison for a new crime within three years (CJC, June 2026).</p></div>
+  <div class="qa"><h4>Wouldn't a new building be cheaper to run?</h4><p>Per bed, probably. But a replacement commits Oregon to staffing about 2,250 beds for decades, when DOC can't fill the jobs it has.</p></div>
+  <div class="qa"><h4>What about the people who work at OSP?</h4><p>DOC is hundreds of officers short. The plan's goal is a state job for every OSP employee, through transfers bargained with AFSCME and SEIU Local 503, first claim on Salem-area jobs, and relocation pay for anyone who chooses to move.</p></div>
+  <div class="qa"><h4>What if the forecast goes up?</h4><p>Closure depends on a sustained population number, not a date alone. If a condition slips, the move slows down; it doesn't turn into a new prison.</p></div>
+  <div class="qa" style="border-bottom:0;padding-bottom:2pt"><h4>Won't this push costs onto counties?</h4><p>Only if the Legislature skips funding supervision at its real cost and appropriating the debt it doesn't issue into community safety. Those are the point. Oregon closed Mill Creek and Shutter Creek in 2021.</p></div>
+  <div class="say" style="margin-top:4pt;margin-bottom:8pt"><div class="k">HOW YOU MIGHT EXPLAIN IT</div><p>&ldquo;DOC's own plan may move everyone out of the Penitentiary for five years while it builds. Let's make the move permanent and skip the $1.22 billion prison.&rdquo;</p></div>
+  <div class="lb" style="margin-top:5pt"><h4>What this summary doesn't show</h4><p class="sm">Debt figures are BarNone estimates of cost avoidance, not a fiscal note, and depend on bond timing and rates. DOC's feasibility study will update cost and size. The dark-bed inventory needs unit-by-unit confirmation. Findings and recommendations are labeled separately. We correct errors in the open: admin@barnoneinc.org.</p></div>
+  <div class="lb" style="margin-top:5pt"><h4>Where it fits in 2027</h4><p class="sm">The Ways and Means Public Safety Subcommittee writes DOC's 2027&ndash;29 budget, including the $20 million design request. The judiciary committees hear medical release and second-look bills.</p></div>
+  <div style="margin-top:4pt"><h4 style="font-size:11.2pt;font-weight:600;margin:0 0 2pt">Read the full 20-page report</h4><p class="sm" style="margin:0">Methods and every source: barnoneinc.org/smart-on-crime-oregon.html. BarNone is nonpartisan and endorses no candidates or parties. admin@barnoneinc.org</p></div>
+</section>
+
+<script src="print.js"></script>
+</body>
+</html>

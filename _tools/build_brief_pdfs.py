@@ -46,15 +46,8 @@ BRIEFS = {
         meta="November 2026 &middot; Washington, by county",
         short="Who Would Benefit from the Review Act",
     ),
-    "smart-on-crime-oregon": dict(
-        no=6, place="Oregon",
-        title=["Smart on crime,", "smart on the budget:", "Oregon"], accent=2,
-        sub="Close the Oregon State Penitentiary. Don't build another one.",
-        stat="$1.22 billion",
-        stat_note="to design and build a new penitentiary in DOC's 2027-29 facility plan; about $2.06 billion with 25 years of interest",
-        meta="November 2026 &middot; Updated Nov. 24, 2026 &middot; Oregon, 2027 session",
-        short="Smart on Crime, Smart on the Budget: Oregon",
-    ),
+    # Brief 6 (Oregon) moved to the designed print build on Dec. 6, 2026:
+    # _tools/print/smart-on-crime-oregon.html, built by _tools/build_print_pdfs.py.
 }
 
 FONTS = """
