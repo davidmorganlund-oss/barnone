@@ -1,0 +1,20 @@
+measure,value
+Period,"Jan 05, 2026 to Nov 24, 2026"
+All decisions listed,6242
+Parole decisions (Regular hearings + Hearing Officer Report reviews),3215
+  Granted (incl. to detainer only),2243
+  Denied (incl. passed to full term),835
+    of which passed to full term release date,252
+  Continued,137
+"Grant rate, of decided cases (%)",72.9
+"Grant rate, of all parole decisions (%)",69.8
+Plain denials with a next hearing date,583
+"  Months to next hearing, median",12
+"  Months to next hearing, mean",20.1
+Parole revocation decisions,1729
+  Revoked,1350
+  Revoked and given a new parole date,471
+"    Months from hearing to new parole date, mean",5.1
+"    Months from hearing to new parole date, median",6.7
+Medical parole decisions,7
+  Granted,4
