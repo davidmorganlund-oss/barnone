@@ -21,8 +21,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 BRIEFS = {
     "smart-on-crime-washington": "Smart on Crime, Smart on the Budget: Washington (BarNone Research Report No. 4)",
     "smart-on-crime-washington-summary": "Smart on Crime, Smart on the Budget: Washington, summary (BarNone Research Report No. 4)",
-    "smart-on-crime-idaho": "Smart on Crime, Smart on the Budget: Idaho (BarNone Research Brief No. 5)",
-    "smart-on-crime-idaho-summary": "Smart on Crime, Smart on the Budget: Idaho, summary (BarNone Research Brief No. 5)",
+    "smart-on-crime-idaho": "Smart on Crime, Smart on the Budget: Idaho (BarNone Research Report No. 5)",
+    "smart-on-crime-idaho-summary": "Smart on Crime, Smart on the Budget: Idaho, summary (BarNone Research Report No. 5)",
 }
 
 
@@ -30,6 +30,8 @@ BRIEFS = {
 SUBJECTS = {
     "smart-on-crime-washington": "Final report, December 2026",
     "smart-on-crime-washington-summary": "Summary of the final report, December 2026",
+    "smart-on-crime-idaho": "Final report, December 2026",
+    "smart-on-crime-idaho-summary": "Summary of the final report, December 2026",
 }
 
 
