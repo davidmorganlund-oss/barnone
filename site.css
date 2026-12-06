@@ -350,6 +350,10 @@ main { display: block; }
 .nt tr.hl td { background: var(--tint); color: var(--red-text); }
 .nt tr.us td { color: var(--muted); font-style: italic; }
 .nt .rk { display: inline-block; min-width: 2.2rem; margin-left: .4rem; font-size: .78rem; color: var(--muted); text-align: right; }
+.nt.wt td:first-child { white-space: normal; width: 34%; }
+.nt.wt td:nth-child(2) { white-space: nowrap; }
+.nt.wt.road td:nth-child(2) { white-space: normal; }
+.nt.wt.road td:first-child { width: 26%; }
 .pairs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
 @media (max-width: 700px) { .pairs { grid-template-columns: 1fr; } }
 .pair { display: grid; gap: .6rem; }
