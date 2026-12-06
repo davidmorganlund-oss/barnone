@@ -1,6 +1,6 @@
 name: Build print PDFs
 
-# Renders the Washington and Idaho "Smart on Crime, Smart on the Budget" briefs
+# Renders the Washington, Idaho and Oregon "Smart on Crime, Smart on the Budget" briefs
 # from _tools/print/. Every run offers the PDFs and cover images as a download
 # (the "print-pdfs" artifact). Run it by hand from the Actions tab with
 # "Commit the rebuilt files" ticked to have it commit them to the branch it ran on.
@@ -50,14 +50,17 @@ jobs:
             smart-on-crime-washington-summary.pdf
             smart-on-crime-idaho.pdf
             smart-on-crime-idaho-summary.pdf
+            smart-on-crime-oregon.pdf
+            smart-on-crime-oregon-summary.pdf
             smart-on-crime-washington-cover.png
             smart-on-crime-idaho-cover.png
+            smart-on-crime-oregon-cover.png
       - name: Commit the rebuilt files
         if: success() && inputs.commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add smart-on-crime-washington.pdf smart-on-crime-washington-summary.pdf smart-on-crime-idaho.pdf smart-on-crime-idaho-summary.pdf smart-on-crime-washington-cover.png smart-on-crime-idaho-cover.png
+          git add smart-on-crime-washington.pdf smart-on-crime-washington-summary.pdf smart-on-crime-idaho.pdf smart-on-crime-idaho-summary.pdf smart-on-crime-oregon.pdf smart-on-crime-oregon-summary.pdf smart-on-crime-washington-cover.png smart-on-crime-idaho-cover.png smart-on-crime-oregon-cover.png
           if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
-          git commit -m "Rebuild the Washington and Idaho brief PDFs from _tools/print"
+          git commit -m "Rebuild the Washington, Idaho and Oregon report PDFs from _tools/print"
           git push
