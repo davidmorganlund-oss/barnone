@@ -4,13 +4,15 @@
 // While either is blank, the Donate page shows the email fallback instead.
 var GIVEBUTTER = { account: 'GvnwoFE7KGUmCvhf', widget: 'LZoqYZ' };
 (function () {
-  if (!GIVEBUTTER.account) return;
+  // Load Givebutter only on pages with a donation slot (the Donate page), not site-wide.
+  var slots = document.querySelectorAll('[data-givebutter-widget]');
+  if (!GIVEBUTTER.account || !slots.length) return;
   var s = document.createElement('script');
   s.async = true;
   s.src = 'https://widgets.givebutter.com/latest.umd.cjs?acct=' + encodeURIComponent(GIVEBUTTER.account) + '&p=other';
   document.head.appendChild(s);
   if (!GIVEBUTTER.widget) return;
-  document.querySelectorAll('[data-givebutter-widget]').forEach(function (slot) {
+  slots.forEach(function (slot) {
     var w = document.createElement('givebutter-widget');
     w.setAttribute('id', GIVEBUTTER.widget);
     slot.appendChild(w);
