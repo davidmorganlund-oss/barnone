@@ -2,7 +2,7 @@
 //   account: Settings > Developers > Widgets (the acct= value in the library code)
 //   widget:  Campaigns > your campaign > Sharing > Widgets > Embed (the id= value)
 // While either is blank, the Donate page shows the email fallback instead.
-var GIVEBUTTER = { account: 'GvnwoFE7KGUmCvhf', widget: '' };
+var GIVEBUTTER = { account: 'GvnwoFE7KGUmCvhf', widget: 'LZoqYZ' };
 (function () {
   if (!GIVEBUTTER.account) return;
   var s = document.createElement('script');
