@@ -130,7 +130,7 @@ sup a{color:var(--red-text)}
 BACK = """<div class="pdf-back"><div class="box">
 <p><strong>BarNone, Inc.</strong> is a nonpartisan 501(c)(3) research and policy organization focused on incarceration in Idaho, Washington, and Oregon. We turn public data into plain-language findings that lawmakers, reporters, and communities can use.</p>
 <p>Read all of our briefs, with sources and data, at <strong>barnoneinc.org</strong>. Corrections and questions: admin@barnoneinc.org.</p>
-<p>Research. Policy. Grace, bar none.</p></div></div>"""
+<p>Research. Policy. No more bars.</p></div></div>"""
 
 def footer(short):
     return ('<div style="width:100%;text-align:center;font-family:\'Public Sans\',sans-serif;'
