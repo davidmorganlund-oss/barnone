@@ -1,3 +1,23 @@
+// Givebutter donations. Paste the two IDs from the Givebutter dashboard here:
+//   account: Settings > Developers > Widgets (the acct= value in the library code)
+//   widget:  Campaigns > your campaign > Sharing > Widgets > Embed (the id= value)
+// While either is blank, the Donate page shows the email fallback instead.
+var GIVEBUTTER = { account: 'GvnwoFE7KGUmCvhf', widget: 'LZoqYZ' };
+(function () {
+  if (!GIVEBUTTER.account) return;
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://widgets.givebutter.com/latest.umd.cjs?acct=' + encodeURIComponent(GIVEBUTTER.account) + '&p=other';
+  document.head.appendChild(s);
+  if (!GIVEBUTTER.widget) return;
+  document.querySelectorAll('[data-givebutter-widget]').forEach(function (slot) {
+    var w = document.createElement('givebutter-widget');
+    w.setAttribute('id', GIVEBUTTER.widget);
+    slot.appendChild(w);
+    var fb = slot.parentNode.querySelector('.gb-fallback');
+    if (fb) fb.style.display = 'none';
+  });
+})();
 document.querySelectorAll('[data-copy]').forEach(function (b) {
   b.addEventListener('click', function () {
     var t = b.getAttribute('data-copy'), done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1800); };
