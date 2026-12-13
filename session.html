@@ -25,7 +25,7 @@
 <meta name="twitter:image" content="https://barnoneinc.org/og-barnone.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "BarNone", "item": "https://barnoneinc.org/"}, {"@type": "ListItem", "position": 2, "name": "2027 Session Tracker", "item": "https://barnoneinc.org/session.html"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,600..800&family=Michroma&family=Public+Sans:ital,wght@0,400..700;1,400&display=swap">
-<link rel="stylesheet" href="site.css?v=20261122">
+<link rel="stylesheet" href="site.css?v=20261213">
 <style>
 .bill-group { display: grid; gap: .8rem; }
 .bill-group + .bill-group { margin-top: 2.4rem; }
@@ -122,11 +122,11 @@
     </div>
   </div>
 </footer>
-<script src="site.js?v=20261213"></script>
+<script src="site.js?v=20261213b"></script>
 <script>
 (function () {
   var areas = ['Corrections and reentry', 'Voting rights', 'Jails and local justice', 'State workforce and higher education'];
-  function esc(t) { var d = document.createElement('div'); d.textContent = t == null ? '' : String(t); return d.innerHTML; }
+  function esc(t) { return (t == null ? '' : String(t)).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;'); }
   function cls(st) { st = (st || '').toLowerCase(); return /law|signed/.test(st) ? 'law' : /dead|failed|died/.test(st) ? 'dead' : ''; }
   fetch('bills.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
     if (!d || !d.bills || !d.bills.length) return;
@@ -137,7 +137,7 @@
       if (!rows.length) return;
       html += '<div class="bill-group"><h3>' + esc(a) + '</h3><div class="table-scroll"><table class="state-table bill-table"><thead><tr><th>Bill</th><th>What it does</th><th>Status</th><th>Latest action</th></tr></thead><tbody>';
       rows.forEach(function (b) {
-        var id = b.url ? '<a href="' + esc(b.url) + '">' + esc(b.bill) + '</a>' : esc(b.bill);
+        var id = /^https:\/\//.test(b.url || '') ? '<a href="' + esc(b.url) + '">' + esc(b.bill) + '</a>' : esc(b.bill);
         html += '<tr><td>' + id + '</td><td>' + esc(b.summary) + '</td><td><span class="bill-status ' + cls(b.status) + '">' + esc(b.status) + '</span></td><td>' + esc(b.last_action) + (b.last_action_date ? '<br><span class="when">' + esc(b.last_action_date) + '</span>' : '') + '</td></tr>';
       });
       html += '</tbody></table></div></div>';
