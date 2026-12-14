@@ -154,7 +154,24 @@
 .tk-how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .tk-how h3{margin:0 0 6px;font-size:var(--step-1)}
 .tk-how p{margin:0;color:var(--muted)}
+.tk-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.tk-fact{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:18px 18px 16px;display:flex;flex-direction:column}
+.tk-fact b{font-family:var(--f-head);font-stretch:112%;font-size:clamp(1.9rem,3vw,2.5rem);font-weight:800;line-height:1.05;color:var(--ember)}
+.tk-fact p{margin:8px 0 12px;font-size:15px}
+.tk-fact span{margin-top:auto;font-size:13px;color:var(--muted)}
+.tk-sub{margin:2.2rem 0 .8rem;font-size:var(--step-1)}
+.tk-reads{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.tk-read{display:block;border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:var(--surface);color:var(--ink);text-decoration:none}
+.tk-read:hover{border-color:var(--ink)}
+.tk-read .kicker{display:block;font-size:13px;color:var(--muted);margin-bottom:4px}
+.tk-read .t{font-weight:700}
+.tk-switch{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 1rem;padding:0;list-style:none}
+.tk-switch a{display:inline-block;font-size:var(--step--1);font-weight:700;letter-spacing:.06em;text-transform:uppercase;border:1.5px solid var(--line);border-radius:999px;padding:.3rem .8rem;color:var(--muted);text-decoration:none}
+.tk-switch a:hover{color:var(--ink);border-color:var(--ink)}
+.tk-switch a[aria-current]{color:var(--ink);border-color:var(--ember);background:color-mix(in srgb,var(--ember) 14%,transparent)}
+@media(max-width:1000px){.tk-facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:900px){.tk-states,.tk-how{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.tk-facts{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.tk-sum b{font-size:1.5rem}.tk-b27 .hide{display:none}}
 </style>
 <style>.tk-state .gd>span{background:var(--surface);padding:12px 16px}.tk-state .gd .lab{display:block}.tk-state .gd .g{display:block}</style>
@@ -179,7 +196,17 @@
 <section class="section" id="states"><div class="wrap">
 <div class="section-head"><p class="eyebrow">Smart on Crime Index &middot; 2025 and 2026 sessions</p><h2>Pick a state</h2><p class="lede">Median grade by caucus. Open a state for every legislator's grade, rank and votes.</p></div>
 <div class="tk-states">
-<a class="tk-state" href="tracker-washington.html">
+<a class="tk-state" href="idaho.html">
+  <span class="top"><span class="st">Idaho</span><span class="op" style="display:block">2027 session opens January 11</span></span>
+  <span class="gd" aria-label="Median grade by caucus, 2025 and 2026 sessions">
+    <span style="display:block"><span class="lab">House Democrats</span><span class="g D">D<small>64</small></span></span>
+    <span style="display:block"><span class="lab">House Republicans</span><span class="g R">F<small>37</small></span></span>
+    <span style="display:block"><span class="lab">Senate Democrats</span><span class="g D">A&minus;<small>92</small></span></span>
+    <span style="display:block"><span class="lab">Senate Republicans</span><span class="g R">F<small>24</small></span></span>
+  </span>
+  <span class="ft"><span>25 scored bills &middot; 108 legislators</span><b>Open &rarr;</b></span>
+</a>
+<a class="tk-state" href="washington.html">
   <span class="top"><span class="st">Washington</span><span class="op" style="display:block">2027 session opens January 11</span></span>
   <span class="gd" aria-label="Median grade by caucus, 2025 and 2026 sessions">
     <span style="display:block"><span class="lab">House Democrats</span><span class="g D">A&minus;<small>90</small></span></span>
@@ -189,7 +216,7 @@
   </span>
   <span class="ft"><span>51 scored bills &middot; 149 legislators</span><b>Open &rarr;</b></span>
 </a>
-<a class="tk-state" href="tracker-oregon.html">
+<a class="tk-state" href="oregon.html">
   <span class="top"><span class="st">Oregon</span><span class="op" style="display:block">2027 session opens January 19</span></span>
   <span class="gd" aria-label="Median grade by caucus, 2025 and 2026 sessions">
     <span style="display:block"><span class="lab">House Democrats</span><span class="g D">B&minus;<small>83</small></span></span>
@@ -198,16 +225,6 @@
     <span style="display:block"><span class="lab">Senate Republicans</span><span class="g R">F<small>54</small></span></span>
   </span>
   <span class="ft"><span>29 scored bills &middot; 94 legislators</span><b>Open &rarr;</b></span>
-</a>
-<a class="tk-state" href="tracker-idaho.html">
-  <span class="top"><span class="st">Idaho</span><span class="op" style="display:block">2027 session opens January 11</span></span>
-  <span class="gd" aria-label="Median grade by caucus, 2025 and 2026 sessions">
-    <span style="display:block"><span class="lab">House Democrats</span><span class="g D">D<small>64</small></span></span>
-    <span style="display:block"><span class="lab">House Republicans</span><span class="g R">F<small>37</small></span></span>
-    <span style="display:block"><span class="lab">Senate Democrats</span><span class="g D">A&minus;<small>92</small></span></span>
-    <span style="display:block"><span class="lab">Senate Republicans</span><span class="g R">F<small>24</small></span></span>
-  </span>
-  <span class="ft"><span>25 scored bills &middot; 108 legislators</span><b>Open &rarr;</b></span>
 </a>
 </div>
 </div></section>
