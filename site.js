@@ -110,3 +110,11 @@ function sel(b) {
   document.addEventListener('visibilitychange', start);
   new IntersectionObserver(function (es) { visible = es[0].isIntersecting; start(); }).observe(c);
 })();
+
+/* Analytics: count clicks on email links (GA4 already counts PDF downloads and outbound links) */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href^="mailto:"]');
+  if (a && typeof window.gtag === 'function') {
+    window.gtag('event', 'email_click', { link_url: a.getAttribute('href').replace(/^mailto:/, '') });
+  }
+});
