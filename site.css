@@ -269,7 +269,9 @@ main { display: block; }
 .logo { display: inline-block; background-image: url("phoenix.png"); background-position: center; background-size: contain; background-repeat: no-repeat; aspect-ratio: 480 / 330; flex: none; }
 .logo-sm { width: 58px; }
 .logo-lg { width: 100%; max-width: 460px; display: block; margin-inline: auto; }
-@media (max-width: 760px) { .logo-lg { max-width: 220px; margin: 0; } }
+/* On phones the header already carries the phoenix, so the big one steps
+   aside and the headline is the first thing people see. */
+@media (max-width: 760px) { .logo-lg { max-width: 220px; margin: 0; } .hero-mark { display: none; } }
 [id] { scroll-margin-top: 5.5rem; }
 .site-nav a[aria-current="true"] { color: var(--red-text); box-shadow: inset 0 -2px 0 var(--red); border-radius: 0; }
 @media (max-width: 900px) { .site-nav a[aria-current="true"] { box-shadow: inset 3px 0 0 var(--red); } }

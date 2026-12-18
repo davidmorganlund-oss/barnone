@@ -118,3 +118,17 @@ document.addEventListener('click', function (e) {
     window.gtag('event', 'email_click', { link_url: a.getAttribute('href').replace(/^mailto:/, '') });
   }
 });
+
+// A whole card that is one link (the featured report, the numbered briefs)
+// would make a screen reader read the full paragraph as the link's name.
+// Name each link by its headline and keep the summary as its description.
+(function () {
+  document.querySelectorAll('a.feature, .brief-list a').forEach(function (a, i) {
+    var h = a.querySelector('h3');
+    if (!h) return;
+    h.id = h.id || 'card-title-' + i;
+    a.setAttribute('aria-labelledby', h.id);
+    var d = a.querySelector('.bl-main .muted, .feature-copy .muted');
+    if (d) { d.id = d.id || 'card-desc-' + i; a.setAttribute('aria-describedby', d.id); }
+  });
+})();
